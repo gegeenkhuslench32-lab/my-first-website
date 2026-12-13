@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <title>3-р бодлого</title>
+        <style>
+            body {
+                background-color: lightyellow;
+                text-align: center;
+            }
+            a {
+                text-decoration: none;
+                padding: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <h2>3-р бодлого</h2>
+        <p>Гараас k бүхэл тоо өгөгдсөн бол 7-ийн цифр хэдэн ширхэг байгааг тоол.</p>
+
+        <input type="number" id="num1"/>
+        <button onclick="v3()">Click</button>
+
+        <script>
+            function v3(){
+                var k,a,b;
+                k=Number(document.getElementById("num1").value);
+                b=0;
+
+                while(k>0){
+                    a=k%10;
+
+                    if(a==7){
+                        b++;
+                    }
+
+                    k=(k-a)/10;
+                }
+
+                window.alert(b);
+            }
+        </script>
+
+        <br><br>
+        <a href="bodlogo1.html">1-р bodlogo</a>
+        <a href="bodlogo2.html">2-р bodlogo</a>
+        <a href="bodlogo3.html">3-р bodlogo</a>
+    </body>
+</html>

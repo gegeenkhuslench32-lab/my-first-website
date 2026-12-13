@@ -1,0 +1,42 @@
+
+<html>
+    <head>
+        <title>1-р бодлого</title>
+        <style>
+            body {
+                background-color: lightblue;
+                text-align: center;
+            }
+            a {
+                text-decoration: none;
+                padding: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <h2>1-р бодлого</h2>
+        <p>Гараас өгөгдсөн бүхэл тоо 6-тай тэнцүү эсэхийг ол.</p>
+
+        <input type="number" id="num1"/>
+        <button onclick="v1()">Click</button>
+
+        <script>
+            function v1(){
+                var a;
+                a=document.getElementById("num1").value;
+
+                if(Number(a)==6){
+                    window.alert("6tai tentsuu");
+                }
+                else{
+                    window.alert("6tai tentsuu bish");
+                }
+            }
+        </script>
+
+        <br><br>
+        <a href="index.html">1-р bodlogo</a>
+        <a href="bodlogo2.html">2-р bodlogo</a>
+        <a href="bodlogo3.html">3-р bodlogo</a>
+    </body>
+</html>

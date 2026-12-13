@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <title>2-р bodlogo</title>
+        <style>
+            body {
+                background-color: lightgreen;
+                text-align: center;
+            }
+            a {
+                padding: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <h2>2-р bodlogo</h2>
+        <p>Гараас b тоо өгөгдсөн бол 1-ээс b хүртэлх тоонуудын нийлбэрийг ол.</p>
+
+        <input type="number" id="num1"/>
+        <button onclick="v2()">Click</button>
+
+        <script>
+            function v2(){
+                var b,s,i;
+                b=Number(document.getElementById("num1").value);
+                s=0;
+
+                for(i=1;i<=b;i++){
+                    s=s+i;
+                }
+
+                window.alert(s);
+            }
+        </script>
+
+        <br><br>
+        <a href="bodlogo1.html">1-р bodlogo</a>
+        <a href="bodlogo2.html">2-р bodlogo</a>
+        <a href="bodlogo3.html">3-р bodlogo</a>
+    </body>
+</html>
